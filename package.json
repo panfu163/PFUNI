@@ -13,6 +13,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "vue-i18n": "^8.18.0"
+    "vue-i18n": "^11.4.22"
   }
 }
